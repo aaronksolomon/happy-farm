@@ -1,0 +1,106 @@
+{
+  "order_lines": 121,
+  "orders": 20,
+  "by_vendor": {
+    "San Diego Seed Company": 20,
+    "Grand Teton Ancient Grains": 1,
+    "Johnny's Selected Seeds": 74,
+    "CountryCreekSeedsUS via Etsy": 2,
+    "True Leaf Market": 21,
+    "Wood Prairie Family Farm": 3
+  },
+  "by_scope": {
+    "food crop / herb seed or planting stock": 114,
+    "cover crop (supplemental; not food stock confirmed)": 5,
+    "garlic bulbs; planting versus food use unresolved": 2
+  },
+  "candidate_rows": 144,
+  "candidates_with_exact_order_match": 54,
+  "candidates_with_related_order": 5,
+  "historical_claims": 37,
+  "queries": 23,
+  "unique_message_bodies_indexed": 110,
+  "checks": [
+    "unique vendor/order/item keys",
+    "all 133 current candidates verified against workspace",
+    "all 70 Johnny food/herb SKUs and quantities match shipment records",
+    "all 41 primary supplier lines parsed from bodies",
+    "parent samples: True Leaf 11825899, SDSC 81126, Wood Prairie 102847, Johnny 12251301",
+    "remaining quantities unknown; no field observation linked to order",
+    "CSV parse/write roundtrip counts",
+    "2026-11-14: user Sheet corrections synchronized; all 20 SDSC lines are packets",
+    "2026-11-14: five Sage Hill seedling lines excluded; original IDs retained for all other lines",
+    "2026-11-14: C144 Danvers 126 added beside C024; O089 verified; Aaron reports some on hand, quantity unknown",
+    "2026-11-14: 15 Everwilde order 175773 receipt SKU/quantity pairs match May 17 delivery notice; line prices sum to $47.74",
+    "2026-11-14: Johnny 05983288 SKU 4679.53 quantity 2 x 1000 matched May 16 fulfillment 8551476; shipped, receipt unverified",
+    "2026-11-14: O080 five additional eggplant six-packs accepted March 23; payment/delivery unverified; earlier seven not established as accepted"
+  ],
+  "request_lines": 38,
+  "exception_lines": 33,
+  "order_date_range": [
+    "2025-07-25",
+    "2026-11-07"
+  ],
+  "read_message_date_range": [
+    "2025-05-01",
+    "2026-11-12"
+  ],
+  "last_reconciled": "2026-11-14",
+  "reconciliation": {
+    "source": "Aaron edits to Google Sheet and conversation clarification",
+    "sdsc_packet_lines": 20,
+    "garlic_records": [
+      "O007",
+      "O126"
+    ],
+    "removed_seedling_records": [
+      "O046",
+      "O047",
+      "O078",
+      "O079",
+      "O080"
+    ],
+    "record_ids_preserved": true,
+    "candidate_rows_unchanged": 143
+  },
+  "flower_pollinator_group": {
+    "reconciled_date": "2026-11-14",
+    "order_lines": 16,
+    "orders": 2,
+    "vendors": 2,
+    "everwilde_xl_packets": 15,
+    "johnnys_units_of_1000_seeds": 2,
+    "delivered_supplier_report_lines": 15,
+    "shipped_receipt_unverified_lines": 1,
+    "remaining_stock_unknown_lines": 16,
+    "product_links": 16,
+    "everwilde_subtotal_usd": "47.74",
+    "everwilde_shipping_usd": "5.96",
+    "everwilde_printed_total_usd": "57.40",
+    "everwilde_unexplained_difference_usd": "3.70",
+    "original_food_herb_exclusions_retained": true,
+    "sheet_verification": {
+      "all_25_fields_per_line_match": true,
+      "vendor_product_links_verified": 16,
+      "leading_zero_order_preserved": true,
+      "everwilde_all_15_receipt_delivery_pairs_match": true,
+      "existing_tab_values_unchanged": [
+        {
+          "tab": "Seed Inventory",
+          "unchanged": true
+        },
+        {
+          "tab": "Planting Candidates",
+          "unchanged": true
+        },
+        {
+          "tab": "FARM TEAM WISH LIST :-)",
+          "unchanged": true
+        }
+      ]
+    },
+    "sheet_tab_id": 20261115,
+    "native_table_range": "A6:Y22",
+    "visual_review": "Cell styles, wrapping, widths, frozen rows and table coverage checked via API; native browser rendering unavailable (Google sign-in)."
+  }
+}

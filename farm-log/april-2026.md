@@ -21,7 +21,7 @@
 
 **backlog/issues/lessons:**
 
-- mulch around plants is no good, remove everywhere
+- remove mulch everywhere
 - insure group days have good instruction on planting seedlings!
 - check for over-watering (watch tomatoes) -- measure actual output in several locations.
 - relocate kale and split up multiple plants so we have full row coverage
@@ -39,7 +39,7 @@
 
 **work:**
 
-- tomato care (dave) completed
+- tomato care (dave) (tying completed)
 - drip tensioners (steve) 3 rows, new weight bags
 - set up automatic watering, add shade to newly seeded carrot/spinach row (carl, aaron)
 - clear mulch around plants in rows 2-5
@@ -58,3 +58,16 @@
 ## Tuesday 4/21
 
 - tomatoes, kale harvest, tensioning, 1 gopher caught, drip leak fixes
+
+## Wednesday 4/22
+
+- planted end of new direct seed row with swiss chard
+- harvested pak choi, napa cabbage, chard
+
+**backlog:**
+
+- change hose at farmhouse for watering walnut tree
+- check fruit tree drip frequency
+
+---
+direct sowed 2 central rows on April 25: salads carrots parsley flowers/herbs

@@ -371,3 +371,7 @@
 -   What level of production feels appropriate for the farm with our current conditions?
 
 -   What expectations does the community (elder brothers) have of us (implicit and explicit)
+
+## Optional follow-up: pollinator strip and native seed exchange
+
+If the farm team chooses a strip it can irrigate and maintain, see the [district habitat-assistance lead and local seed-library example](../grants/opportunities.md#pollinator-habitat--technical-assistance-before-grant-paperwork). This is a planning reference, not a planting or funding commitment.
