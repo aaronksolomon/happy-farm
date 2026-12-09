@@ -1,5 +1,7 @@
 # Johnny’s seed selections and planting months for Happy Farm
 
+**Meeting date and time unconfirmed.** Aaron recalls a Saturday. The [November 28 farm log](../../farm-log/november-2026.md#saturday-1128) records a seed-order discussion, and the [December 1 farm log](../../farm-log/december-2026.md#tuesday-121) records catalog selections. Neither entry identifies the meeting summarized here.
+
 The farm team reviewed Johnny’s catalog for the Escondido beds at Deer Park Monastery. The main choices were colorful bell peppers, classic carving pumpkins, familiar squash, two slicing cucumbers, and whole heads of romaine. The tables preserve which varieties the team chose, which it wanted to compare, and where the seed supply or variety name still needs checking.
 
 **Reading the tables.** Months are suggested times to put plants or seed into outdoor beds in inland San Diego County. They are recurring seasonal targets. Suitability estimates draw on the county planting guide, breeder descriptions, and the farm experience recorded in the meeting. A “trial” means the result at Happy Farm is still an open question. [UC San Diego County planting guide](https://ucanr.edu/site/uc-master-gardener-program-san-diego-county/article/vegetable-garden-planting-guide-san-diego)
@@ -59,6 +61,6 @@ For winter successions, UC’s inland calendar extends leaf lettuce through Marc
 
 ## Before ordering
 
-- Check packets and the purchasing spreadsheet, especially Marketmore, Black Summer, Allstar, Ovation, and the stored watermelon seed. Tomatoes were already planned. The team reported adequate broccoli, cauliflower, cabbage, and carrot supplies. [Farm vegetable inventory](vegetable-data.csv) · [Seedling plan](../schedules/seedlings-order.csv)
+- Check packets and the purchasing spreadsheet, especially Marketmore, Black Summer, Allstar, Ovation, and the stored watermelon seed. Tomatoes were already planned. The team reported adequate broccoli, cauliflower, cabbage, and carrot supplies. [Farm vegetable inventory](../../data/plants/vegetable-data.csv) · [Seedling plan](../../data/schedules/seedlings-order.csv)
 - Ask Spencer for the first-year curly kale, the classic large eggplant, and a melon he has grown successfully nearby.
 - Label each trial at planting with the variety and date, particularly the pepper colors, the two cucumbers, and the kabocha. That will let the team connect fruit quality and kitchen use back to the seed packet.
