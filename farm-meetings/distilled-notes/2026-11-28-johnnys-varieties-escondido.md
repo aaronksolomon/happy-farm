@@ -1,6 +1,6 @@
 # Johnny’s seed selections and planting months for Happy Farm
 
-**Meeting date and time unconfirmed.** Aaron recalls a Saturday. The [November 28 farm log](../../farm-log/november-2026.md#saturday-1128) records a seed-order discussion, and the [December 1 farm log](../../farm-log/december-2026.md#tuesday-121) records catalog selections. Neither entry identifies the meeting summarized here.
+**Farm meeting, Saturday, November 28, 2026.** See the [meeting summary](2026-11-28-farm-team-meeting.md) and the [farm log for that day](../../farm-log/november-2026.md#saturday-1128).
 
 The farm team reviewed Johnny’s catalog for the Escondido beds at Deer Park Monastery. The main choices were colorful bell peppers, classic carving pumpkins, familiar squash, two slicing cucumbers, and whole heads of romaine. The tables preserve which varieties the team chose, which it wanted to compare, and where the seed supply or variety name still needs checking.
 
